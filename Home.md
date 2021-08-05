@@ -1,1 +1,1 @@
-all lower case
+with no secret
